@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms chatx_reentrancy_blocked
+#print axioms chatx_underpaid_rejected
+#print axioms chatx_zero_owner_rejected
+#print axioms chatx_mint_preserves_cap
+#print axioms chatx_mint_conserves_supply_diff
+end LeanVerify
